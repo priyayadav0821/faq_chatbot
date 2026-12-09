@@ -1,0 +1,41 @@
+INTERNSHIP PROJECT REPORT
+TASK 2: CHATBOT FOR FAQs
+
+1. INTRODUCTION
+AskMate is a web-based FAQ chatbot designed to answer common questions about student life and internships. It uses natural language processing techniques to compare a user's question with stored FAQ questions and display the most relevant answer.
+
+2. OBJECTIVES
+- To collect frequently asked questions and their answers.
+- To preprocess user text using NLP techniques.
+- To identify the most similar FAQ question.
+- To display the matching answer as a chatbot response.
+- To provide a simple chat interface for user interaction.
+
+3. TECHNOLOGIES USED
+HTML5, CSS3 and JavaScript are used to build the website. JavaScript implements tokenization, text normalization, stop-word removal, TF-IDF weighting and cosine similarity for question matching.
+
+4. FAQ DATASET
+The chatbot contains sample questions and answers related to internships, applications, resumes, interviews, certificates, programming skills and communication with mentors.
+
+5. WORKING OF THE CHATBOT
+First, the user enters a question in the chat box. The system converts the text to lowercase, removes punctuation and tokenizes it into words. Common stop words are removed. The remaining terms are converted into TF-IDF vectors. Cosine similarity is calculated between the user's question and each stored FAQ question. The chatbot selects the highest-scoring match and displays its associated answer. If no match reaches the selected threshold, a fallback response is displayed.
+
+6. FEATURES
+- Interactive chatbot interface.
+- Predefined FAQ question-and-answer dataset.
+- Text preprocessing.
+- TF-IDF term weighting.
+- Cosine similarity matching.
+- Suggested questions.
+- Fallback response for unmatched questions.
+- New chat/reset option.
+- Responsive layout.
+
+7. TESTING
+Test the chatbot with questions such as "What is an internship?", "How can I apply for an internship?" and "How do I prepare for an interview?". Also test an unrelated question to verify that the fallback response is displayed.
+
+8. LIMITATIONS
+The chatbot can only answer questions represented in its FAQ dataset. It uses basic similarity matching and does not generate new answers. Its performance depends on the FAQ data and the wording of user questions.
+
+9. CONCLUSION
+The FAQ chatbot demonstrates how NLP preprocessing and text similarity techniques can be used to build a basic question-answering system. The project provides practical experience with text processing, matching algorithms, JavaScript and interactive web development.
